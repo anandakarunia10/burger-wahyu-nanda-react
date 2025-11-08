@@ -1,0 +1,31 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop Gaming ROG",
+    "price": 25000000,
+    "image": "/images/laptop-rog.png",
+    "description": "Laptop gaming yang bukan kaleng-kaleng! ROG Zephyrus ini siap melibas semua game dari yang ringan sampai berat tanpa ngelag. Desain tipis, performa buas, RGB-nya nyala kayak disko malam Jumat. Kalau udah punya ini, fps drop tinggal kenangan!"
+  },
+  {
+    "id": 2,
+    "name": "Monitor Ultrawide 27” Predator",
+    "price": 3500000,
+    "image": "/images/monitor.png",
+    "description": "Monitor segede gaban buat para jagoan! Layar ultrawide-nya bikin tiap game terasa kayak nyata — detail tajam, warna nendang, refresh rate tinggi. Mau nonton anime, edit video, atau nge-game? Semua jadi *cinematic experience* bro!"
+  },
+  {
+    "id": 3,
+    "name": "Mouse Gaming RGB Megatron",
+    "price": 450000,
+    "image": "/images/mouse.png",
+    "description": "Mouse yang kalau digenggam langsung terasa aura kemenangan! DPI bisa diatur sampai dewa, lampu RGB-nya bisa nyalain mood sebelum war. Klik-nya responsif, desainnya ergonomis — tangan betah, lawan menyerah."
+  },
+  {
+    "id": 4,
+    "name": "Keyboard Mechanical Thunderstrike",
+    "price": 1250000,
+    "image": "/images/keyboard.png",
+    "description": "Tiap ketikan bunyinya kayak lagu kemenangan! Switch-nya empuk tapi nendang, cocok buat gamer sekaligus coder sejati. RGB-nya bisa disetel gaya badai petir atau aurora — pokoknya, bikin meja kerja lo berasa markas pro player."
+  }
+  
+]
